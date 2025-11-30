@@ -1,0 +1,34 @@
+# Java / Maven
+/target/
+/out/
+*.class
+*.jar
+
+# IntelliJ
+/.idea/
+/*.iml
+*.iws
+*.ipr
+/.gradle/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+
+# Maven wrapper
+.mvn/
+
+# Environment / local config
+/src/main/resources/application.properties
+/application.properties
+.env
+
+# IntelliJ run configs and local files
+/run/
+/.vscode/
+
+# other
+*.keystore

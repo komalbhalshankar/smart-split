@@ -1,0 +1,20 @@
+# application.properties.example - commit this (placeholders only)
+
+# --------------------------
+# Database (placeholders)
+spring.datasource.url=jdbc:mysql://localhost:3306/smartsplit
+spring.datasource.username=DB_USERNAME_PLACEHOLDER
+spring.datasource.password=DB_PASSWORD_PLACEHOLDER
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
+# --------------------------
+# JWT & App secrets
+jwt.secret=JWT_SECRET_PLACEHOLDER
+jwt.expiration=3600000
+
+# --------------------------
+# Razorpay (placeholders)
+razorpay.key.id=RAZORPAY_KEY_ID_PLACEHOLDER
+razorpay.key.secret=RAZORPAY_KEY_SECRET_PLACEHOLDER
